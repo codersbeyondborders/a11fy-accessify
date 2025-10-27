@@ -1,0 +1,21 @@
+# Web Framework
+fastapi[all]
+
+# ASGI Server
+uvicorn
+
+# Browser Automation & Web Scraping
+playwright
+beautifulsoup4
+
+# Google AI Libraries
+google-generativeai
+google-cloud-aiplatform
+google-adk
+
+# Environment Variable Management
+python-dotenv
+
+# HTTP Requests and Image Processing
+requests
+Pillow

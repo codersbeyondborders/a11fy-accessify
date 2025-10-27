@@ -1,0 +1,94 @@
+# =================================================================
+# General & OS-specific files
+# =================================================================
+
+# IDE-specific folders
+.idea/
+.vscode/
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =================================================================
+# Backend (Python / FastAPI)
+# =================================================================
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment variables
+# IMPORTANT: Never commit your API keys or other secrets!
+.env
+.env.*
+!.env.example
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+
+# =================================================================
+# Frontend (Node.js / Vite)
+# =================================================================
+
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+.svelte-kit/ # If you ever switch back to SvelteKit
+.vercel/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables (already covered by the backend section, but good to have here too)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Playwright reports and traces
+test-results/
+playwright-report/
+playwright/.cache/
